@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Data, model weights, caches, generated predictions, and experiment outputs
+data/
+model/
+models/
+cache/
+outputs/
+results/
+logs/
+checkpoints/
+*.parquet
+*.json
+*.jsonl
+*.csv
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
